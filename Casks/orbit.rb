@@ -1,6 +1,6 @@
 cask "orbit" do
-  version "1.1.3"
-  sha256 "4e3e80bca5603f44c879ea8ed5d7dc2f76634274b107e8cc76fa34c51ce4531f"
+  version "1.1.4"
+  sha256 "2823ea3af080ee563da6ab86b06ca1193317b1197b49329e3de627b2fe9bd375"
 
   url "https://orbitmac.com/downloads/Orbit-#{version}.dmg"
   name "Orbit"
